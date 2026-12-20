@@ -1,0 +1,14 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fairspecs-2026-tech-pricing-data",
+  "title": "FairSpecs Open Tech Pricing Datasets (2026)",
+  "description": "Primary-source-verified 2026 hardware and software pricing datasets (3D printers, prebuilt gaming PCs, time-tracking SaaS) published by FairSpecs.com.",
+  "homepage": "https://fairspecs.com/data/",
+  "version": "1.0.1",
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0" }],
+  "resources": [
+    { "name": "3d-printers-2026", "path": "3d-printers-2026.csv", "format": "csv", "mediatype": "text/csv" },
+    { "name": "gaming-pcs-2026", "path": "gaming-pcs-2026.csv", "format": "csv", "mediatype": "text/csv" },
+    { "name": "time-tracking-2026", "path": "time-tracking-2026.csv", "format": "csv", "mediatype": "text/csv" }
+  ]
+}
