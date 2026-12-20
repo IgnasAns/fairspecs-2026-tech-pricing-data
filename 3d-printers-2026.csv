@@ -1,0 +1,8 @@
+name,slug,type,standalone_usd,combo_usd,day1_ready_usd,build_volume_mm,enclosure,checked_at,fairspecs_url
+"Bambu Lab P2S","bambu-lab-p2s","CoreXY FDM","549","799","599","256x256x256","Enclosed","2026-12-20","https://fairspecs.com/3d-printers/#bambu-lab-p2s"
+"Elegoo Centauri Carbon","elegoo-centauri-carbon","CoreXY FDM","299","299","349","256x256x256","Enclosed","2026-12-20","https://fairspecs.com/3d-printers/#elegoo-centauri-carbon"
+"Anycubic Kobra S1 Combo","anycubic-kobra-s1-combo","CoreXY FDM (4-color ACE Pro)","499","499","579","250x250x250","Enclosed","2026-12-20","https://fairspecs.com/3d-printers/#anycubic-kobra-s1-combo"
+"Bambu Lab A1 mini","bambu-lab-a1-mini","Bedslinger FDM","199","349","239","180x180x180","Open","2026-12-20","https://fairspecs.com/3d-printers/#bambu-lab-a1-mini"
+"Prusa CORE One","prusa-core-one","CoreXY FDM (Open/EU)","949","1199","999","250x220x270","Active Chamber","2026-12-20","https://fairspecs.com/3d-printers/#prusa-core-one"
+"Creality K2 Plus Combo","creality-k2-plus-combo","Large CoreXY FDM (CFS)","1499","1499","1579","350x350x350","Active Chamber","2026-12-20","https://fairspecs.com/3d-printers/#creality-k2-plus-combo"
+"Elegoo Saturn 4 Ultra","elegoo-saturn-4-ultra","MSLA Resin (12K/16K)","399","579","579","218x122x220","UV Hood (+Wash/Cure required)","2026-12-20","https://fairspecs.com/3d-printers/#elegoo-saturn-4-ultra"

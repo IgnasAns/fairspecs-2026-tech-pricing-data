@@ -1,0 +1,91 @@
+{
+  "source": "https://fairspecs.com/3d-printers/",
+  "license": "CC BY 4.0",
+  "checked_at": "2026-12-20",
+  "items": [
+    {
+      "name": "Bambu Lab P2S",
+      "slug": "bambu-lab-p2s",
+      "type": "CoreXY FDM",
+      "standalone_usd": 549,
+      "combo_usd": 799,
+      "day1_ready_usd": 599,
+      "build_volume_mm": "256x256x256",
+      "enclosure": "Enclosed",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#bambu-lab-p2s"
+    },
+    {
+      "name": "Elegoo Centauri Carbon",
+      "slug": "elegoo-centauri-carbon",
+      "type": "CoreXY FDM",
+      "standalone_usd": 299,
+      "combo_usd": 299,
+      "day1_ready_usd": 349,
+      "build_volume_mm": "256x256x256",
+      "enclosure": "Enclosed",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#elegoo-centauri-carbon"
+    },
+    {
+      "name": "Anycubic Kobra S1 Combo",
+      "slug": "anycubic-kobra-s1-combo",
+      "type": "CoreXY FDM (4-color ACE Pro)",
+      "standalone_usd": 499,
+      "combo_usd": 499,
+      "day1_ready_usd": 579,
+      "build_volume_mm": "250x250x250",
+      "enclosure": "Enclosed",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#anycubic-kobra-s1-combo"
+    },
+    {
+      "name": "Bambu Lab A1 mini",
+      "slug": "bambu-lab-a1-mini",
+      "type": "Bedslinger FDM",
+      "standalone_usd": 199,
+      "combo_usd": 349,
+      "day1_ready_usd": 239,
+      "build_volume_mm": "180x180x180",
+      "enclosure": "Open",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#bambu-lab-a1-mini"
+    },
+    {
+      "name": "Prusa CORE One",
+      "slug": "prusa-core-one",
+      "type": "CoreXY FDM (Open/EU)",
+      "standalone_usd": 949,
+      "combo_usd": 1199,
+      "day1_ready_usd": 999,
+      "build_volume_mm": "250x220x270",
+      "enclosure": "Active Chamber",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#prusa-core-one"
+    },
+    {
+      "name": "Creality K2 Plus Combo",
+      "slug": "creality-k2-plus-combo",
+      "type": "Large CoreXY FDM (CFS)",
+      "standalone_usd": 1499,
+      "combo_usd": 1499,
+      "day1_ready_usd": 1579,
+      "build_volume_mm": "350x350x350",
+      "enclosure": "Active Chamber",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#creality-k2-plus-combo"
+    },
+    {
+      "name": "Elegoo Saturn 4 Ultra",
+      "slug": "elegoo-saturn-4-ultra",
+      "type": "MSLA Resin (12K/16K)",
+      "standalone_usd": 399,
+      "combo_usd": 579,
+      "day1_ready_usd": 579,
+      "build_volume_mm": "218x122x220",
+      "enclosure": "UV Hood (+Wash/Cure required)",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/3d-printers/#elegoo-saturn-4-ultra"
+    }
+  ]
+}

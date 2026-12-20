@@ -1,0 +1,73 @@
+{
+  "source": "https://fairspecs.com/gaming-pcs/",
+  "license": "CC BY 4.0",
+  "checked_at": "2026-12-20",
+  "items": [
+    {
+      "name": "Corsair Vengeance a7500",
+      "slug": "corsair-vengeance-a7500",
+      "price_usd": 2999,
+      "msrp_usd": 3299,
+      "cpu": "Ryzen 7 9800X3D",
+      "gpu": "RTX 5080",
+      "ram_ssd": "32GB DDR5 / 1TB NVMe",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/gaming-pcs/#corsair-vengeance-a7500"
+    },
+    {
+      "name": "ASUS ROG G700",
+      "slug": "asus-rog-g700",
+      "price_usd": 2199,
+      "msrp_usd": 2199,
+      "cpu": "Core Ultra 7 265F",
+      "gpu": "RTX 5070 Ti",
+      "ram_ssd": "32GB DDR5 / 2TB NVMe",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/gaming-pcs/#asus-rog-g700"
+    },
+    {
+      "name": "CyberPowerPC Gamer Xtreme",
+      "slug": "cyberpowerpc-gamer-xtreme",
+      "price_usd": 1299,
+      "msrp_usd": 1399,
+      "cpu": "Core i5-14400F",
+      "gpu": "RTX 5060 Ti",
+      "ram_ssd": "16GB DDR5 / 1TB NVMe",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/gaming-pcs/#cyberpowerpc-gamer-xtreme"
+    },
+    {
+      "name": "Lenovo Legion Tower 5i Gen 10",
+      "slug": "lenovo-legion-tower-5i-gen-10",
+      "price_usd": 1699,
+      "msrp_usd": 1849,
+      "cpu": "Core Ultra 7 265F",
+      "gpu": "RTX 5070",
+      "ram_ssd": "32GB DDR5 / 1TB NVMe",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/gaming-pcs/#lenovo-legion-tower-5i-gen-10"
+    },
+    {
+      "name": "MAINGEAR MG-1 Mk2",
+      "slug": "maingear-mg-1-mk2",
+      "price_usd": 1899,
+      "msrp_usd": 1899,
+      "cpu": "Ryzen 7 9700X",
+      "gpu": "RTX 5070",
+      "ram_ssd": "32GB DDR5 / 1TB NVMe",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/gaming-pcs/#maingear-mg-1-mk2"
+    },
+    {
+      "name": "Lenovo Legion Tower 7i Gen 10",
+      "slug": "lenovo-legion-tower-7i-gen-10",
+      "price_usd": 3499,
+      "msrp_usd": 3899,
+      "cpu": "Core Ultra 9 285K",
+      "gpu": "RTX 5080",
+      "ram_ssd": "32GB DDR5 / 2TB NVMe",
+      "checked_at": "2026-12-20",
+      "fairspecs_url": "https://fairspecs.com/gaming-pcs/#lenovo-legion-tower-7i-gen-10"
+    }
+  ]
+}
