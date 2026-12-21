@@ -1,46 +1,44 @@
-# FairSpecs Open Tech Pricing Datasets (2026)
+# Tech prices 2026: 3D printers, gaming PCs and time tracking software
 
-[![FairSpecs.com](https://img.shields.io/badge/Live%20Calculators-FairSpecs.com-FACC15?style=flat-square&labelColor=0B0B0D)](https://fairspecs.com/)
-[![Verified](https://img.shields.io/badge/Checked-20%20Dec%202026-0a5c3c?style=flat-square)](https://fairspecs.com/methodology/)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-5a6577?style=flat-square)](./LICENSE)
+Three small price datasets as JSON and CSV, from [FairSpecs.com](https://fairspecs.com/). Each row has the date the price was checked and a link to the page it came from. Most were checked on 21 December 2026.
 
-Open, source-checked 2026 hardware and software pricing datasets published under CC BY 4.0 by **[FairSpecs.com](https://fairspecs.com/)**. Every number is checked directly against the official manufacturer or store page with ISO checked dates and real Day-1 / 1-year total cost math.
+Most prices are from the maker or a shop. A few are from press pages, and the source link shows which. Shops change prices often, so open the source before you buy.
 
-## Datasets Included
-
-| Dataset | JSON | CSV | Live Interactive Audit |
+| Dataset | JSON | CSV | On FairSpecs |
 |---|---|---|---|
-| **2026 3D Printers (Day-1 Cost & Multi-Color)** | [3d-printers-2026.json](./3d-printers-2026.json) | [3d-printers-2026.csv](./3d-printers-2026.csv) | [Best 3D Printers 2026](https://fairspecs.com/3d-printers/) · [Bang for Buck](https://fairspecs.com/bang-for-buck/3d-printers/) |
-| **2026 Prebuilt Gaming PCs (Markup Audit)** | [gaming-pcs-2026.json](./gaming-pcs-2026.json) | [gaming-pcs-2026.csv](./gaming-pcs-2026.csv) | [Best Gaming PCs 2026](https://fairspecs.com/gaming-pcs/) · [Bang for Buck](https://fairspecs.com/bang-for-buck/gaming-pcs/) |
-| **2026 Time Tracking SaaS (1–25 Seat 1-Year Math)** | [time-tracking-2026.json](./time-tracking-2026.json) | [time-tracking-2026.csv](./time-tracking-2026.csv) | [Time Tracking Calculator](https://fairspecs.com/time-tracking/) · [Cheapest Matrix](https://fairspecs.com/time-tracking/cheapest/) |
+| 7 3D printers | [JSON](./3d-printers-2026.json) | [CSV](./3d-printers-2026.csv) | [3D printers](https://fairspecs.com/3d-printers/) |
+| 4 prebuilt gaming PCs | [JSON](./gaming-pcs-2026.json) | [CSV](./gaming-pcs-2026.csv) | [Gaming PCs](https://fairspecs.com/gaming-pcs/) |
+| 11 time tracking tools | [JSON](./time-tracking-2026.json) | [CSV](./time-tracking-2026.csv) | [Time tracking](https://fairspecs.com/time-tracking/) |
 
-## 2026 3D Printers: Sticker Price vs. Real Day-1 Cost
+The time tracking file includes [BaseHour](https://basehour.com), which is made by the team behind FairSpecs. It is marked as our product in both files.
 
-| Printer | Architecture | Sticker Price | Multi-Color / Combo | Real Day-1 Ready Cost | Full Audit |
-|---|---|---:|---:|---:|---|
-| **Elegoo Centauri Carbon** | Enclosed CoreXY FDM | $299 | $299 | $349 | [Review](https://fairspecs.com/3d-printers/#elegoo-centauri-carbon) |
-| **Bambu Lab A1 mini** | Open Bedslinger FDM | $199 | $349 (AMS lite) | $239 | [Review](https://fairspecs.com/3d-printers/#bambu-lab-a1-mini) |
-| **Anycubic Kobra S1 Combo** | Enclosed CoreXY + ACE Pro | $499 | $499 | $579 | [Review](https://fairspecs.com/3d-printers/#anycubic-kobra-s1-combo) |
-| **Bambu Lab P2S** | Enclosed CoreXY FDM | $549 | $799 (AMS 2 Pro) | $599 | [Review](https://fairspecs.com/3d-printers/#bambu-lab-p2s) |
-| **Elegoo Saturn 4 Ultra** | MSLA Resin | $399 | $579 (+Wash/Cure/PPE) | $579 | [Review](https://fairspecs.com/3d-printers/#elegoo-saturn-4-ultra) |
-| **Prusa CORE One** | Active-Chamber CoreXY | $949 | $1,199 (Assembled) | $999 | [Review](https://fairspecs.com/3d-printers/#prusa-core-one) |
-| **Creality K2 Plus Combo** | 350mm CoreXY + CFS | $1,499 | $1,499 | $1,579 | [Review](https://fairspecs.com/3d-printers/#creality-k2-plus-combo) |
+## 3D printers
 
-## All 12 Audited Categories on FairSpecs.com
+| Printer | Printer price | With multicolor | Multicolor system |
+|---|---:|---:|---|
+| [Bambu Lab A1 mini](https://fairspecs.com/3d-printers/#bambu-lab-a1-mini) | $219 | $329 | 4-color AMS lite Combo ($329 list, $299 until 5 January 2027) |
+| [Elegoo Centauri Carbon 2 Combo](https://fairspecs.com/3d-printers/#elegoo-centauri-carbon-2) | $449 | $449 | 4-color CANVAS included ($449 list, $399 on sale) |
+| [Anycubic Kobra S1 ACE 2 Pro Combo](https://fairspecs.com/3d-printers/#anycubic-kobra-s1-combo) | $499 | $499 | 4-color ACE 2 Pro with dryer included ($499) |
+| [Bambu Lab P2S](https://fairspecs.com/3d-printers/#bambu-lab-p2s) | $549 | $749 | 4-color AMS 2 Pro Combo ($749 list, $649 until 5 January 2027) |
+| [Elegoo Saturn 4 Ultra 16K](https://fairspecs.com/3d-printers/#elegoo-saturn-4-ultra) | $649.99 | no | none |
+| [Prusa CORE One+](https://fairspecs.com/3d-printers/#prusa-core-one-plus) | $949 | $1,318 | Kit plus 5-color MMU3 add-on ($949 + $369). Assembled printer without it: $1,199 |
+| [Creality K2 Plus Combo](https://fairspecs.com/3d-printers/#creality-k2-plus-combo) | $1,299 | $1,499 | 4-color CFS Combo ($1,499 list, $1,099 on sale) |
 
-- [Best Bang for the Buck Master Index (All 12 Categories)](https://fairspecs.com/bang-for-buck/)
-- [Best 3D Printers (2026)](https://fairspecs.com/3d-printers/)
-- [Best Gaming PCs (2026)](https://fairspecs.com/gaming-pcs/)
-- [Best Kids & Family PCs](https://fairspecs.com/kids-pc/)
-- [Best Christmas 2026 Tech Gifts (20 Audited Picks)](https://fairspecs.com/christmas-gifts/)
-- [Best ANC Headphones](https://fairspecs.com/headphones/)
-- [Best Wireless Mice](https://fairspecs.com/mice/)
-- [Best Ultraportable Laptops (Real Configured RAM/SSD Cost)](https://fairspecs.com/laptops/)
-- [Best Unlocked Phones](https://fairspecs.com/phones/)
-- [Best Everyday Apps (VPNs, Password Managers & Notes)](https://fairspecs.com/apps/)
-- [Best Project Management Tools](https://fairspecs.com/project-management/)
-- [Best Time Tracking Software](https://fairspecs.com/time-tracking/) *(includes [BaseHour](https://basehour.com), marked "Our product" on every page)*
+## Gaming PCs
 
-## Attribution & Methodology
+| PC | Price | List price | Graphics | Memory | Checked |
+|---|---:|---:|---|---|---|
+| [CyberPowerPC Gamer Xtreme (RTX 5060)](https://fairspecs.com/gaming-pcs/#cyberpowerpc-gamer-xtreme) | $1,249.99 | $1,499.99 | NVIDIA GeForce RTX 5060 (8GB) | 16GB DDR5 (one or two sticks not stated) | 2026-12-21 |
+| [ASUS ROG G700 (RTX 5070)](https://fairspecs.com/gaming-pcs/#asus-rog-g700) | $2,199.99 | $2,199.99 | NVIDIA GeForce RTX 5070 (12GB GDDR7, ASUS Prime) | 32GB DDR5 (2×16GB, four slots) | 2026-12-21 |
+| [Lenovo Legion Tower 5i Gen 10](https://fairspecs.com/gaming-pcs/#lenovo-legion-tower-5i-gen-10) | $2,229.99 | $3,668.99 | NVIDIA GeForce RTX 5070 Ti (16GB) | 32GB DDR5 | 2026-11-24 |
+| [Corsair Vengeance a7500](https://fairspecs.com/gaming-pcs/#corsair-vengeance-a7500) | $3,299.99 | $3,299.99 | NVIDIA GeForce RTX 5070 Ti (16GB) | 32GB DDR5 (2×16GB, brand may vary) | 2026-12-21 |
 
-Published under **CC BY 4.0**. Reuse freely in benchmarks, spreadsheets, articles, or apps with attribution to [FairSpecs.com](https://fairspecs.com/). Full verification rules and disclosure policy: [fairspecs.com/methodology/](https://fairspecs.com/methodology/) and [fairspecs.com/disclosure/](https://fairspecs.com/disclosure/).
+When we checked, the ASUS was out of stock and the Corsair was on backorder. The Lenovo price is from Notebookcheck.
+
+## Correction, 22 December 2026
+
+Version 1.0 had wrong or outdated prices and some discontinued models. Everything was checked again for version 1.1. Some products were replaced and some field names changed, so check your import if you used the earlier files.
+
+## Use
+
+Licensed under CC BY 4.0. Use it anywhere with a link to [FairSpecs.com](https://fairspecs.com/). How we check prices is on the [methodology page](https://fairspecs.com/methodology/), and who owns what is in the [disclosure](https://fairspecs.com/disclosure/).

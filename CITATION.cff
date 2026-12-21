@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "FairSpecs Open Tech Pricing Datasets (2026)"
-message: "If you use these verified hardware or SaaS pricing datasets, please cite FairSpecs.com."
+message: "If you use these price datasets, please cite FairSpecs.com."
 type: dataset
 authors:
   - family-names: "Anskaitis"
@@ -8,7 +8,7 @@ authors:
     email: "ianskaitis@gmail.com"
 repository-code: "https://github.com/IgnasAns/fairspecs-2026-tech-pricing-data"
 url: "https://fairspecs.com/data/"
-abstract: "Source-checked 2026 pricing, free-tier limits, seat minimums, and Day-1 / 1-year total cost datasets across 3D printers, prebuilt gaming PCs, and time-tracking SaaS verified directly against official vendor pages."
+abstract: "Prices of 3D printers, prebuilt gaming PCs and time tracking software in 2026, with the date and source page of each price."
 keywords:
   - open-data
   - pricing-dataset
@@ -17,5 +17,5 @@ keywords:
   - time-tracking
   - saas-pricing
 license: CC-BY-4.0
-version: "1.0.1"
-date-released: "2026-12-20"
+version: "1.1.0"
+date-released: "2026-12-22"
